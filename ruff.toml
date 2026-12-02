@@ -1,0 +1,41 @@
+indent-width = 4
+line-length = 99
+target-version = "py311"
+include = ["src/**/*.py", "tests/**/*.py", "tools/**/*.py", "pyproject.toml", "ruff.toml"]
+output-format = "grouped"
+
+[format]
+docstring-code-format = true
+docstring-code-line-length = 99
+indent-style = "space"
+line-ending = "lf"
+quote-style = "double"
+
+[lint]
+preview = true
+select = [
+    "A",   # flake8-builtins
+    "B",   # flake8-bugbear
+    "D",   # pydocstyle
+    "DOC", # pydoclint
+    "E",   # pycodestyle (error)
+    "F",   # pyflakes
+    "I",   # isort
+    "TC",  # flake8-type-checking
+    "W",   # pycodestyle (warning)
+]
+
+ignore = [
+    "D203", # allow nonstandard blank-line placement before classes
+    "D213", # permit flexible second-line formatting in multi-line summaries
+]
+
+[lint.pydoclint]
+ignore-one-line-docstrings = true  # allow single-line docstrings
+
+[lint.pydocstyle]
+convention = "numpy"
+ignore-var-parameters = true  # temporarily ignore checks for *args/**kwargs parameter names
+
+[lint.flake8-copyright]
+notice-rgx = '(?i)# SPDX-FileCopyrightText: Vanessa Aloia\s*\n\s*# SPDX-License-Identifier: MIT'

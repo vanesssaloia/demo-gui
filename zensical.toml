@@ -1,0 +1,132 @@
+# ============================================================================
+#
+# Zensical configuration of the demo-gui documentation.
+# Read more: https://zensical.org/docs/
+#
+# ============================================================================
+
+[project]
+site_name = "demo-gui"
+site_description = "GUI to read, plot and analyse beta series and time-frequency data."
+site_author = "Vanessa Aloia"
+site_url = ""
+copyright = """
+Copyright &copy; 2026-present Vanessa Aloia
+"""
+
+# Navigation is derived from the directory structure of "docs_dir"; the
+# explicit definition below only fixes the order of the pages.
+# Read more: https://zensical.org/docs/setup/navigation/
+nav = [
+    { "Home" = "index.md" },
+    { "Install" = "install.md" },
+    { "User guide" = "user_guide.md" },
+    { "Reference" = [
+        "reference/index.md",
+        { "Data reader" = [
+            "reference/processing/index.md",
+            "reference/processing/api.md",
+        ] },
+        { "GUI" = [
+            "reference/gui/index.md",
+            "reference/gui/api.md",
+        ] },
+    ] },
+    { "Changelog" = "changelog.md" },
+    { "About" = ["about/build.md"] },
+]
+
+# ----------------------------------------------------------------------------
+# Section for configuring theme options
+# ----------------------------------------------------------------------------
+[project.theme]
+language = "en"
+logo = "assets/logo.png"
+favicon = "assets/logo.png"
+
+features = [
+    "announce.dismiss",
+    "content.code.annotate",
+    "content.code.copy",
+    "content.code.select",
+    "content.footnote.tooltips",
+    "content.tabs.link",
+    "content.tooltips",
+    "navigation.footer",
+    "navigation.indexes",
+    "navigation.instant",
+    "navigation.instant.prefetch",
+    "navigation.instant.progress",
+    "navigation.path",
+    "navigation.sections",
+    "navigation.top",
+    "navigation.tracking",
+    "search.highlight",
+]
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+pygments_lang_class = true
+auto_title = true
+linenums_style = "pymdownx-inline"
+line_spans = "__span"
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+    { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.pymdownx.mark]
+[project.markdown_extensions.pymdownx.blocks.caption]
+[project.markdown_extensions.pymdownx.tasklist]
+custom_checkbox = true
+[project.markdown_extensions.pymdownx.emoji]
+emoji_index = "zensical.extensions.emoji.twemoji"
+emoji_generator = "zensical.extensions.emoji.to_svg"
+
+# ----------------------------------------------------------------------------
+# Color schemes (light / dark toggle)
+# Read more: https://zensical.org/docs/setup/colors/
+# ----------------------------------------------------------------------------
+[[project.theme.palette]]
+scheme = "default"
+primary = "deep-purple"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "deep-purple"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+# ----------------------------------------------------------------------------
+# PLUGINS
+# ----------------------------------------------------------------------------
+[project.plugins.mkdocstrings.handlers.python]
+paths = ["src"]
+inventories = [
+    "https://docs.python.org/3/objects.inv",
+    "https://numpy.org/doc/stable/objects.inv",
+    "https://docs.xarray.dev/en/stable/objects.inv",
+]
+
+[project.plugins.mkdocstrings.handlers.python.options]
+docstring_style = "numpy"
+show_signature_annotations = true
+inherited_members = false  # do not list all the Qt methods
+show_source = false
+show_root_heading = true
+show_root_toc_entry = true
+show_root_full_path = false
+show_object_full_path = false
+show_category_heading = true
+separate_signature = true
+show_if_no_docstring = false
+unwrap_annotated = true
+members_order = "source"

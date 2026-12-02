@@ -1,0 +1,278 @@
+
+QWidget{
+    background-color: #2e333e;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+
+QWidget#main-menu {
+    background-color: #23242b;
+}
+
+QWidget#side-menu  {
+    border: 2px solid #2e333e;
+    border-radius: 10px;
+}
+
+QWidget#form-metadata QLineEdit{
+    background: transparent;
+    border: none; 
+}
+QFormLayout QLineEdit{
+    background: transparent;
+    border: none;
+}
+QWidget#menu-field {
+    background-color: #2e333e;
+    border: 2px solid #2e333e;
+    border-radius: 10px;
+}
+
+QWidget#log-console {
+    background-color:  #2e333e;
+    border: 2px solid  #2e333e;
+    border-radius: 10px;
+
+}
+
+QComboBox {
+    background-color: #252936;
+    border: 1px solid #3b4152;
+    border-radius: 8px;
+    padding: 8px 12px;
+    min-height: 20px;
+    font-weight: 500;
+    color: #ffffff; /* Assicurati che il testo sia visibile sullo sfondo scuro */
+}
+
+QComboBox:hover {
+    border-color: #667085;
+    background-color: #2b3040;
+}
+
+QComboBox:focus {
+    border: 2px solid #258522;
+}
+
+/* Gestisce l'area del pulsante della tendina */
+QComboBox::drop-down {
+    width: 32px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+
+QComboBox::down-arrow {
+    image:  url({down_arrow});
+    width: 12px;  /* Dimensioni reali dell'icona */
+    height: 12px;
+    margin-right: 12px;
+}
+
+
+QComboBox QAbstractItemView {
+    outline: none;
+    background-color: #252936;
+    border: 1px solid #3b4152;
+    border-radius: 10px;
+    color: #ffffff;
+}
+
+QComboBox QAbstractItemView::item {
+    padding: 6px 12px;
+    border: none;
+}
+
+QComboBox QAbstractItemView::item:hover { /* Aggiunto anche :selected per Windows */
+    padding: 6px 12px;
+    border: none;
+    background-color: #2e333e;
+    color: #258522; /* Cambia il testo in verde quando ci passi sopra */
+}
+
+QPushButton {
+    background-color:  #2e333e;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    text-align: left;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+QPushButton:hover {
+    background-color: #2e333e;
+}
+QPlainTextEdit {
+    background-color: #23242b;
+    
+    border: none;
+}
+
+/* ---------- Vertical scrollbar ---------- */
+QScrollBar:vertical {
+    background: transparent;
+    width: 10px;
+    margin: 0;
+}
+QScrollBar::handle:vertical {
+    background: #3b4054;
+    border-radius: 5px;
+    min-height: 30px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #4f5570;
+}
+QScrollBar::handle:vertical:pressed {
+    background: #6b7294;
+}
+
+/* ---------- Horizontal scrollbar ---------- */
+QScrollBar:horizontal {
+    background: transparent;
+    height: 10px;
+    margin: 0;
+}
+QScrollBar::handle:horizontal {
+    background: #3b4054;
+    border-radius: 5px;
+    min-width: 30px;
+}
+QScrollBar::handle:horizontal:hover {
+    background: #4f5570;
+}
+QScrollBar::handle:horizontal:pressed {
+    background: #6b7294;
+}
+/* ---------- Remove arrows and the track "pages" ---------- */
+QScrollBar::add-line, QScrollBar::sub-line {
+    width: 0px;
+    height: 0px;
+    background: none;
+    border: none;
+}
+QScrollBar::add-page, QScrollBar::sub-page {
+    background: none;
+}
+
+/* Square where the two scrollbars meet */
+QAbstractScrollArea::corner {
+    background: transparent;
+}
+
+QToolBar {
+    background-color: #23242b;
+    color: #61696e;
+    padding-right: 100px;
+}
+
+QToolBar::separator {
+    background-color: rgba(255, 255, 255, 0.3);
+    width: 1;
+    margin: 6px 4px;
+}
+QToolBar QToolButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 4px;
+    margin: 2px;
+}
+QToolBar QToolButton#analysis-button{
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 4px;
+    margin: 2px;
+}
+QToolBar QToolButton::menu-indicator{
+    image: none; 
+}
+
+/* 2. Quando il mouse passa sopra il pulsante (Hover) */
+QToolBar QToolButton:hover {
+    background-color: #4b5155;
+    border: 1px solid transparent;
+}
+
+/* 2. Quando il mouse passa sopra il pulsante (Hover) */
+QToolBar QToolButton:checked {
+    background-color: #61696e;
+    border: 1px solid transparent;
+}
+/* 3. Quando il pulsante viene cliccato e tenuto premuto (Pressed) */
+QToolBar QToolButton:pressed {
+    background-color: #61696e;
+    border: 1px solid #61696e;
+}
+QToolBar QWidget{
+    background-color: transparent;
+    color: #9ca1a7;
+}
+
+QToolBar QPushButton {
+    background-color: rgba(37, 133, 34, 0.3);
+    color: white;
+}
+
+
+QProgressDialog {
+    background-color: #2e333e;
+    border: 1px solid #2e333e;
+    border-radius: 8px;
+}
+QProgressDialog QLabel,
+QProgressDialog QProgressBar {
+    background: transparent;
+}
+
+QMenu {
+    background-color: #2e333e;
+    border: 1px solid #3b4152;
+    border-radius: 8px;
+    padding: 4px;
+    color: #ffffff;
+}
+
+QMenu::item {
+    background-color: transparent;
+    padding: 6px 24px 6px 12px;
+    border-radius: 4px;
+    margin: 1px 2px;
+    font-weight: bold;
+}
+
+QMenu::item:selected {          /* hover or keyboard focus */
+    background-color: #2e333e;
+    color: #258522;
+}
+/* ---------- Side menu cards ---------- */
+QFrame#menu-card {
+    background-color: #272b35;
+    border: 1px solid #3b4152;
+    border-radius: 10px;
+}
+QFrame#menu-card QLabel,
+QFrame#menu-card QWidget#card-fields {
+    background: transparent;
+    border: none;
+}
+QFrame#menu-card QLabel#card-title {
+    color: #8c52ff;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding-bottom: 2px;
+}
+QFrame#menu-card QLabel#field-name {
+    color: #9ca1a7;
+}
+QFrame#menu-card QLabel#field-value {
+    color: #ffffff;
+    font-weight: 600;
+}
+QFrame#menu-card QLabel#card-placeholder {
+    color: #6b7280;
+    font-style: italic;
+}
